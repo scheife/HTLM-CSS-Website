@@ -1,0 +1,22 @@
+div {
+    background-color: gray;
+    width: 300px;
+    height: 300px;
+
+    margin-bottom: 50px; /* Unten */
+    margin-right: 20px; /* Rechts */
+    margin-left: 100px; /* Links */
+    margin-top: 80px; /* Oben */
+
+    padding-top: 20px; /* Oben */
+    padding-bottom: 30px; /* Unten */
+    padding-left: 50px; /* Links */
+    padding-right: 10px; /* Rechts */
+
+    /* Kurzschreibweise (TOP, RIGHT, BOTTOM, LEFT)
+
+    padding: 100px 50px 75px 25px
+    margin: 100px 75px 80px 25px
+    
+    */
+}

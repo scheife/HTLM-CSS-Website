@@ -1,0 +1,43 @@
+#vordefiniert {
+    width: 300px;
+    height: 300px;
+    background-color: olive;
+}
+
+#hex {
+    width: 300px;
+    height: 300px;
+    background-color: #6bdfe5;
+}
+
+#rgb {
+    width: 300px;
+    height: 300px;
+    background-color: rgb(150, 130, 230);
+}
+
+#rgba {
+    width: 300px;
+    height: 300px;
+    background-color: rgba(50, 150, 60, 0.3);
+}
+
+.hintergrund {
+    width: 400px;
+    height: 400px;
+    padding: 50px;
+    box-sizing: border-box;
+    background-color: rgb(255, 155, 235);
+}
+
+#hsl {
+    width: 300px;
+    height: 300px;
+    background-color: hsl(167, 77%, 50%);
+}
+
+#hsla {
+    width: 300px;
+    height: 300px;
+    background-color: hsla(44, 33%, 53%, 0.4);
+}

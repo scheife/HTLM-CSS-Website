@@ -1,0 +1,25 @@
+@font-face {
+    font-family: "Spactral";
+    src:    url(fonts/spectral-regular.ttf) format("truetype"), 
+            url(fonts/spectral-regular.woff2) format("woff2");
+    font-style: normal; /* oder italic */
+    font-weight: normal; /* bold für Fettertext, 400 (normal) 700 (bold) */
+}
+
+@font-face {
+    font-family: "Spactral";
+    src:    url(fonts/spectral-italic.woff2) format("woff2");
+    font-style: italic; 
+    font-weight: normal; 
+}
+
+@font-face {
+    font-family: "Spactral";
+    src:    url(fonts/spectral-bold.woff2) format("woff2");
+    font-style: normal; 
+    font-weight: bold; 
+}
+
+body {
+    font-family: "Spactral";
+}

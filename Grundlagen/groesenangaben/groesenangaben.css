@@ -1,0 +1,38 @@
+#absolut {
+    width: 300px;
+    height: 300px;
+    font-size: 20px;
+    background-color: red;
+}
+
+#prozent {
+    width: 20%;
+    height: 20%;
+    background-color: green;
+
+}
+
+html, body {
+    height: 100%;
+}
+
+body {
+    margin: 0;
+    font-size: 20px;
+}
+
+#em {
+    font-size: 2em; /* nimmt die größe des Elternelemens an (body) */
+}
+
+.em {
+    font-size: 2em; /* nimmt immer das 2 fache vom Elternelement */
+}
+
+#rem {
+    font-size: 2rem;
+}
+
+.rem {
+    font-size: 2rem; /* nimmt immer das 2 fache vom Elternelement */
+}

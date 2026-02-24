@@ -1,0 +1,96 @@
+div {
+    width: 200px;
+    height: 200px;
+    background-color: gray;
+    margin-bottom: 20px;
+}
+
+#div1 {
+    border: 20px solid red; /* Kurzschreibweiße */
+}
+
+#div2 {
+    border-width: 20px;     /* Größe */
+    border-style: solid;    /* Optik */
+    border-color: red;    /* Farbe */
+}
+
+#div3 {
+    border-width: 20px;     /* Größe */
+    border-style: dotted;    /* Optik */
+    border-color: red;    /* Farbe */
+}
+
+#div4 {
+    border-width: 20px;     /* Größe */
+    border-style: dashed;    /* Optik */
+    border-color: red;    /* Farbe */
+}
+
+#div5 {
+    border-width: 20px;     /* Größe */
+    border-style: double;    /* Optik */
+    border-color: red;    /* Farbe */
+}
+
+#div6 {
+    border-width: 20px;     /* Größe */
+    border-style: groove;    /* Optik */
+    border-color: red;    /* Farbe */
+}
+
+#div7 {
+    border-width: 20px;     /* Größe */
+    border-style: ridge;    /* Optik */
+    border-color: red;    /* Farbe */
+}
+
+#div8 {
+    border-width: 20px;     /* Größe */
+    border-style: inset;    /* Optik */
+    border-color: red;    /* Farbe */
+}
+
+#div9 {
+    border-width: 20px;     /* Größe */
+    border-style: outset;    /* Optik */
+    border-color: red;    /* Farbe */
+}
+
+#div10 {
+    border-bottom: 10px solid blue;
+    border-top: 20px dotted red;
+    border-right: 100px groove pink;
+    border-left: 30px dashed green;
+}
+
+#div11 {
+    border-bottom-width: 20px;
+    border-bottom-style: solid;
+    border-bottom-color: yellow;
+    border-top-width: 20px;
+    border-top-style: solid;
+    border-top-color: yellow;
+    border-right-width: 20px;
+    border-right-style: solid;
+    border-right-color: yellow;
+    border-left-width: 20px;
+    border-left-style: solid;
+    border-left-color: yellow;
+}
+
+#div12 {
+    color: white;
+    font-weight: bold;
+    height: 50px;
+    width: 400px;
+    padding: 15px;
+    font-size: 20px;
+    box-sizing: border-box;
+    background-color: deepskyblue;
+    border-left: 10px solid dodgerblue;
+}
+
+#div13 {
+    
+}

@@ -1,0 +1,16 @@
+* {
+    box-sizing: border-box; /* haltet alle Größen für alle Divs, die festgelegte Größe ein */
+}
+
+div {
+    width: 300px;
+    height: 300px;
+    padding: 50px;
+    background-color: gray;
+    margin: 20px;
+}
+
+#div1 {
+    border: 20px solid red;
+}
+
